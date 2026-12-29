@@ -8,6 +8,15 @@ Track is a project and task management app I built to organise tasks and follow 
 
 **[Open Track](https://track-jeel.vercel.app)**
 
+## Features
+
+- Working task board with To Do, In Progress and Done columns
+- Add tasks with project name, priority and due date
+- Move tasks between columns and delete tasks
+- Search tasks and projects
+- Task counts and completion percentage
+- Tasks saved in the browser, with no sign-up needed to try the demo
+
 ## Built with
 - Next.js
 - TypeScript
