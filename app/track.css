@@ -1,0 +1,37 @@
+.track-page{min-height:100vh;background:#0b1824;color:#f5f8fa;padding:48px 20px 64px;font-family:Arial,Helvetica,sans-serif}
+.track-hero,.track-panel{max-width:1180px;margin:0 auto}
+.track-hero{display:grid;grid-template-columns:1.4fr 1fr;gap:36px;align-items:center;margin-bottom:36px}
+.track-eyebrow{color:#2dd4bf;font-weight:800;letter-spacing:.14em;font-size:13px;margin:0 0 10px}
+.track-hero h1{font-size:clamp(56px,9vw,96px);line-height:1;margin:0 0 16px}
+.track-sub{color:#c3d2dc;font-size:19px;line-height:1.55;max-width:620px;margin:0}
+.track-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.track-btn{background:#2dd4bf;color:#08202a;font-weight:800;text-decoration:none;padding:13px 20px;border-radius:14px}
+.track-btn.ghost{background:transparent;color:#f5f8fa;border:1px solid #35546a}
+.track-stats{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.track-stats div{background:#122636;border:1px solid #2a4a5f;border-radius:20px;padding:22px}
+.track-stats strong{display:block;font-size:38px;color:#f5c542}
+.track-stats span{color:#a9bfcc}
+.track-panel{background:#0f2233;border:1px solid #24455c;border-radius:26px;padding:24px}
+.track-form{display:grid;grid-template-columns:2fr 1.4fr 1fr 1fr auto;gap:10px}
+.track-form input,.track-form select,.track-tools input{background:#0b1824;color:#f5f8fa;border:1px solid #35546a;border-radius:12px;padding:12px;font-size:15px;min-width:0}
+.track-form button,.track-tools button{background:#2dd4bf;color:#08202a;border:0;border-radius:12px;padding:12px 18px;font-weight:800;cursor:pointer}
+.track-tools{display:flex;gap:10px;margin:14px 0 22px}
+.track-tools input{flex:1}
+.track-tools button{background:#f5c542}
+.track-board{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.track-column{background:#0b1824;border:1px solid #24455c;border-radius:20px;padding:16px;min-height:260px}
+.track-column h2{font-size:20px;margin:2px 0 16px}
+.track-column h2 span{color:#2dd4bf}
+.track-card{background:#173247;border:1px solid #2a4a5f;border-radius:16px;padding:16px;margin-bottom:12px}
+.track-card-top{display:flex;justify-content:space-between;gap:12px}
+.track-card-top button{background:transparent;border:0;color:#fda4af;font-size:22px;cursor:pointer;line-height:1}
+.track-card p{color:#a9bfcc;margin:8px 0 12px}
+.track-priority{display:inline-block;font-size:12px;font-weight:800;padding:5px 9px;border-radius:999px;background:#164e4a;color:#5eead4}
+.track-priority.high{background:#5b2333;color:#fda4af}
+.track-priority.medium{background:#57451a;color:#fcd34d}
+.track-move{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.track-move button{background:#0f2233;color:#dbeafe;border:1px solid #35546a;border-radius:10px;padding:8px 10px;cursor:pointer}
+.track-empty,.track-note{color:#8fa8b8}
+.track-note{margin:20px 0 0;font-size:14px}
+@media(max-width:900px){.track-hero{grid-template-columns:1fr}.track-form{grid-template-columns:1fr 1fr}.track-board{grid-template-columns:1fr}}
+@media(max-width:560px){.track-form{grid-template-columns:1fr}.track-tools{flex-direction:column}.track-stats{grid-template-columns:1fr 1fr}}
