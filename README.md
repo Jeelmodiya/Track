@@ -1,6 +1,12 @@
 # Track
 
+![Track project preview](assets/track-preview.png)
+
 Track is a project and task management app I built to organise tasks and follow progress in one place.
+
+## Live demo
+
+**[Open Track](https://track-jeel.vercel.app)**
 
 ## Built with
 - Next.js
